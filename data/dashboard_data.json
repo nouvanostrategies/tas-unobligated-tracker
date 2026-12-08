@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:11:01.502318Z",
+  "last_updated": "2026-12-08T17:32:58.904446Z",
   "apportionments": [],
   "sample_tas_balances": [
     {
@@ -10,10 +10,10 @@
       "context": "USADF (Independent Agency)",
       "fy": "2024",
       "total_budgetary_resources": 45000000,
-      "unobligated_balance": 5850000,
-      "apportioned_unobligated": 4563000,
-      "unapportioned_unobligated": 936000,
-      "expired_unobligated": 351000,
+      "unobligated_balance": 4500000,
+      "apportioned_unobligated": 3510000,
+      "unapportioned_unobligated": 720000,
+      "expired_unobligated": 270000,
       "status": "Active"
     },
     {
@@ -24,10 +24,10 @@
       "context": "USADF (Independent Agency)",
       "fy": "2025",
       "total_budgetary_resources": 46575000,
-      "unobligated_balance": 6520500,
-      "apportioned_unobligated": 5085990,
-      "unapportioned_unobligated": 1043280,
-      "expired_unobligated": 391230,
+      "unobligated_balance": 6986250,
+      "apportioned_unobligated": 5449275,
+      "unapportioned_unobligated": 1117800,
+      "expired_unobligated": 419175,
       "status": "Active"
     },
     {
@@ -38,10 +38,10 @@
       "context": "USADF (Independent Agency)",
       "fy": "2026",
       "total_budgetary_resources": 48150000,
-      "unobligated_balance": 3370500,
-      "apportioned_unobligated": 2628990,
-      "unapportioned_unobligated": 539280,
-      "expired_unobligated": 202230,
+      "unobligated_balance": 7704000,
+      "apportioned_unobligated": 6009120,
+      "unapportioned_unobligated": 1232640,
+      "expired_unobligated": 462240,
       "status": "Active"
     },
     {
@@ -52,10 +52,10 @@
       "context": "USADF (Independent Agency)",
       "fy": "2027",
       "total_budgetary_resources": 49725000,
-      "unobligated_balance": 4475250,
-      "apportioned_unobligated": 3490695,
-      "unapportioned_unobligated": 716040,
-      "expired_unobligated": 268515,
+      "unobligated_balance": 3978000,
+      "apportioned_unobligated": 3102840,
+      "unapportioned_unobligated": 636480,
+      "expired_unobligated": 238680,
       "status": "Active"
     },
     {
@@ -66,10 +66,10 @@
       "context": "State Dept (INL)",
       "fy": "2024",
       "total_budgetary_resources": 1420000000,
-      "unobligated_balance": 184600000,
-      "apportioned_unobligated": 143988000,
-      "unapportioned_unobligated": 29536000,
-      "expired_unobligated": 11076000,
+      "unobligated_balance": 156200000,
+      "apportioned_unobligated": 121836000,
+      "unapportioned_unobligated": 24992000,
+      "expired_unobligated": 9372000,
       "status": "Active"
     },
     {
@@ -80,10 +80,10 @@
       "context": "State Dept (INL)",
       "fy": "2025",
       "total_budgetary_resources": 1469700000,
-      "unobligated_balance": 205758000,
-      "apportioned_unobligated": 160491240,
-      "unapportioned_unobligated": 32921280,
-      "expired_unobligated": 12345480,
+      "unobligated_balance": 161667000,
+      "apportioned_unobligated": 126100260,
+      "unapportioned_unobligated": 25866720,
+      "expired_unobligated": 9700020,
       "status": "Active"
     },
     {
@@ -94,10 +94,10 @@
       "context": "State Dept (INL)",
       "fy": "2026",
       "total_budgetary_resources": 1519400000,
-      "unobligated_balance": 227910000,
-      "apportioned_unobligated": 177769800,
-      "unapportioned_unobligated": 36465600,
-      "expired_unobligated": 13674600,
+      "unobligated_balance": 212716000,
+      "apportioned_unobligated": 165918480,
+      "unapportioned_unobligated": 34034560,
+      "expired_unobligated": 12762960,
       "status": "Active"
     },
     {
@@ -108,10 +108,10 @@
       "context": "State Dept (INL)",
       "fy": "2027",
       "total_budgetary_resources": 1569100000,
-      "unobligated_balance": 125528000,
-      "apportioned_unobligated": 97911840,
-      "unapportioned_unobligated": 20084480,
-      "expired_unobligated": 7531680,
+      "unobligated_balance": 219674000,
+      "apportioned_unobligated": 171345720,
+      "unapportioned_unobligated": 35147840,
+      "expired_unobligated": 13180440,
       "status": "Active"
     },
     {
@@ -122,10 +122,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2024",
       "total_budgetary_resources": 112000000,
-      "unobligated_balance": 7840000,
-      "apportioned_unobligated": 6115200,
-      "unapportioned_unobligated": 1254400,
-      "expired_unobligated": 470400,
+      "unobligated_balance": 15680000,
+      "apportioned_unobligated": 12230400,
+      "unapportioned_unobligated": 2508800,
+      "expired_unobligated": 940800,
       "status": "Active"
     },
     {
@@ -136,10 +136,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2025",
       "total_budgetary_resources": 115919999,
-      "unobligated_balance": 16228799,
-      "apportioned_unobligated": 12658463,
-      "unapportioned_unobligated": 2596607,
-      "expired_unobligated": 973729,
+      "unobligated_balance": 10432799,
+      "apportioned_unobligated": 8137583,
+      "unapportioned_unobligated": 1669247,
+      "expired_unobligated": 625969,
       "status": "Active"
     },
     {
@@ -150,10 +150,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2026",
       "total_budgetary_resources": 119840000,
-      "unobligated_balance": 11984000,
-      "apportioned_unobligated": 9347520,
-      "unapportioned_unobligated": 1917440,
-      "expired_unobligated": 719040,
+      "unobligated_balance": 19174400,
+      "apportioned_unobligated": 14956032,
+      "unapportioned_unobligated": 3067904,
+      "expired_unobligated": 1150464,
       "status": "Active"
     },
     {
@@ -164,10 +164,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2027",
       "total_budgetary_resources": 123760000,
-      "unobligated_balance": 19801600,
-      "apportioned_unobligated": 15445248,
-      "unapportioned_unobligated": 3168256,
-      "expired_unobligated": 1188096,
+      "unobligated_balance": 8663200,
+      "apportioned_unobligated": 6757296,
+      "unapportioned_unobligated": 1386112,
+      "expired_unobligated": 519792,
       "status": "Active"
     },
     {
@@ -178,10 +178,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2024",
       "total_budgetary_resources": 6100000000,
-      "unobligated_balance": 671000000,
-      "apportioned_unobligated": 523380000,
-      "unapportioned_unobligated": 107360000,
-      "expired_unobligated": 40260000,
+      "unobligated_balance": 793000000,
+      "apportioned_unobligated": 618540000,
+      "unapportioned_unobligated": 126880000,
+      "expired_unobligated": 47580000,
       "status": "Active"
     },
     {
@@ -192,10 +192,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2025",
       "total_budgetary_resources": 6313499999,
-      "unobligated_balance": 820754999,
-      "apportioned_unobligated": 640188899,
-      "unapportioned_unobligated": 131320799,
-      "expired_unobligated": 49245301,
+      "unobligated_balance": 947024999,
+      "apportioned_unobligated": 738679499,
+      "unapportioned_unobligated": 151523999,
+      "expired_unobligated": 56821501,
       "status": "Active"
     },
     {
@@ -206,10 +206,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2026",
       "total_budgetary_resources": 6527000000,
-      "unobligated_balance": 1044320000,
-      "apportioned_unobligated": 814569600,
-      "unapportioned_unobligated": 167091200,
-      "expired_unobligated": 62659200,
+      "unobligated_balance": 717970000,
+      "apportioned_unobligated": 560016600,
+      "unapportioned_unobligated": 114875200,
+      "expired_unobligated": 43078200,
       "status": "Active"
     },
     {
@@ -220,10 +220,10 @@
       "context": "Policy: State / Exec: DoD",
       "fy": "2027",
       "total_budgetary_resources": 6740500000,
-      "unobligated_balance": 943670000,
-      "apportioned_unobligated": 736062600,
-      "unapportioned_unobligated": 150987200,
-      "expired_unobligated": 56620200,
+      "unobligated_balance": 606645000,
+      "apportioned_unobligated": 473183100,
+      "unapportioned_unobligated": 97063200,
+      "expired_unobligated": 36398700,
       "status": "Active"
     },
     {
@@ -234,10 +234,10 @@
       "context": "IAF (Independent Agency)",
       "fy": "2024",
       "total_budgetary_resources": 48000000,
-      "unobligated_balance": 4320000,
-      "apportioned_unobligated": 3369600,
-      "unapportioned_unobligated": 691200,
-      "expired_unobligated": 259200,
+      "unobligated_balance": 5280000,
+      "apportioned_unobligated": 4118400,
+      "unapportioned_unobligated": 844800,
+      "expired_unobligated": 316800,
       "status": "Active"
     },
     {
@@ -248,10 +248,10 @@
       "context": "IAF (Independent Agency)",
       "fy": "2025",
       "total_budgetary_resources": 49679999,
-      "unobligated_balance": 6458399,
-      "apportioned_unobligated": 5037551,
-      "unapportioned_unobligated": 1033343,
-      "expired_unobligated": 387505,
+      "unobligated_balance": 5464799,
+      "apportioned_unobligated": 4262543,
+      "unapportioned_unobligated": 874367,
+      "expired_unobligated": 327889,
       "status": "Active"
     },
     {
@@ -276,10 +276,10 @@
       "context": "IAF (Independent Agency)",
       "fy": "2027",
       "total_budgetary_resources": 53040000,
-      "unobligated_balance": 6895200,
-      "apportioned_unobligated": 5378256,
-      "unapportioned_unobligated": 1103232,
-      "expired_unobligated": 413712,
+      "unobligated_balance": 7956000,
+      "apportioned_unobligated": 6205680,
+      "unapportioned_unobligated": 1272960,
+      "expired_unobligated": 477360,
       "status": "Active"
     },
     {
@@ -290,10 +290,10 @@
       "context": "USDA / Joint with USAID BHA",
       "fy": "2024",
       "total_budgetary_resources": 1750000000,
-      "unobligated_balance": 140000000,
-      "apportioned_unobligated": 109200000,
-      "unapportioned_unobligated": 22400000,
-      "expired_unobligated": 8400000,
+      "unobligated_balance": 157500000,
+      "apportioned_unobligated": 122850000,
+      "unapportioned_unobligated": 25200000,
+      "expired_unobligated": 9450000,
       "status": "Active"
     },
     {
@@ -304,10 +304,10 @@
       "context": "USDA / Joint with USAID BHA",
       "fy": "2025",
       "total_budgetary_resources": 1811249999,
-      "unobligated_balance": 217349999,
-      "apportioned_unobligated": 169532999,
-      "unapportioned_unobligated": 34775999,
-      "expired_unobligated": 13041001,
+      "unobligated_balance": 271687499,
+      "apportioned_unobligated": 211916249,
+      "unapportioned_unobligated": 43469999,
+      "expired_unobligated": 16301251,
       "status": "Active"
     },
     {
@@ -318,10 +318,10 @@
       "context": "USDA / Joint with USAID BHA",
       "fy": "2026",
       "total_budgetary_resources": 1872500000,
-      "unobligated_balance": 262150000,
-      "apportioned_unobligated": 204477000,
-      "unapportioned_unobligated": 41944000,
-      "expired_unobligated": 15729000,
+      "unobligated_balance": 205975000,
+      "apportioned_unobligated": 160660500,
+      "unapportioned_unobligated": 32956000,
+      "expired_unobligated": 12358500,
       "status": "Active"
     },
     {
@@ -332,10 +332,10 @@
       "context": "USDA / Joint with USAID BHA",
       "fy": "2027",
       "total_budgetary_resources": 1933750000,
-      "unobligated_balance": 309400000,
-      "apportioned_unobligated": 241332000,
-      "unapportioned_unobligated": 49504000,
-      "expired_unobligated": 18564000,
+      "unobligated_balance": 212712500,
+      "apportioned_unobligated": 165915750,
+      "unapportioned_unobligated": 34034000,
+      "expired_unobligated": 12762750,
       "status": "Active"
     },
     {
@@ -346,10 +346,10 @@
       "context": "USDA FAS",
       "fy": "2024",
       "total_budgetary_resources": 245000000,
-      "unobligated_balance": 22050000,
-      "apportioned_unobligated": 17199000,
-      "unapportioned_unobligated": 3528000,
-      "expired_unobligated": 1323000,
+      "unobligated_balance": 34300000,
+      "apportioned_unobligated": 26754000,
+      "unapportioned_unobligated": 5488000,
+      "expired_unobligated": 2058000,
       "status": "Active"
     },
     {
@@ -360,10 +360,10 @@
       "context": "USDA FAS",
       "fy": "2025",
       "total_budgetary_resources": 253574999,
-      "unobligated_balance": 17750249,
-      "apportioned_unobligated": 13845194,
-      "unapportioned_unobligated": 2840039,
-      "expired_unobligated": 1065016,
+      "unobligated_balance": 35500499,
+      "apportioned_unobligated": 27690389,
+      "unapportioned_unobligated": 5680079,
+      "expired_unobligated": 2130031,
       "status": "Active"
     },
     {
@@ -374,10 +374,10 @@
       "context": "USDA FAS",
       "fy": "2026",
       "total_budgetary_resources": 262150000,
-      "unobligated_balance": 20972000,
-      "apportioned_unobligated": 16358160,
-      "unapportioned_unobligated": 3355520,
-      "expired_unobligated": 1258320,
+      "unobligated_balance": 28836500,
+      "apportioned_unobligated": 22492470,
+      "unapportioned_unobligated": 4613840,
+      "expired_unobligated": 1730190,
       "status": "Active"
     },
     {
@@ -388,10 +388,10 @@
       "context": "USDA FAS",
       "fy": "2027",
       "total_budgetary_resources": 270725000,
-      "unobligated_balance": 43316000,
-      "apportioned_unobligated": 33786480,
-      "unapportioned_unobligated": 6930560,
-      "expired_unobligated": 2598960,
+      "unobligated_balance": 40608750,
+      "apportioned_unobligated": 31674825,
+      "unapportioned_unobligated": 6497400,
+      "expired_unobligated": 2436525,
       "status": "Active"
     },
     {
@@ -402,10 +402,10 @@
       "context": "USDA FAS",
       "fy": "2024",
       "total_budgetary_resources": 85000000,
-      "unobligated_balance": 7650000,
-      "apportioned_unobligated": 5967000,
-      "unapportioned_unobligated": 1224000,
-      "expired_unobligated": 459000,
+      "unobligated_balance": 5950000,
+      "apportioned_unobligated": 4641000,
+      "unapportioned_unobligated": 952000,
+      "expired_unobligated": 357000,
       "status": "Active"
     },
     {
@@ -416,10 +416,10 @@
       "context": "USDA FAS",
       "fy": "2025",
       "total_budgetary_resources": 87975000,
-      "unobligated_balance": 8797500,
-      "apportioned_unobligated": 6862050,
-      "unapportioned_unobligated": 1407600,
-      "expired_unobligated": 527850,
+      "unobligated_balance": 9677250,
+      "apportioned_unobligated": 7548255,
+      "unapportioned_unobligated": 1548360,
+      "expired_unobligated": 580635,
       "status": "Active"
     },
     {
@@ -444,10 +444,10 @@
       "context": "USDA FAS",
       "fy": "2027",
       "total_budgetary_resources": 93925000,
-      "unobligated_balance": 15028000,
-      "apportioned_unobligated": 11721840,
-      "unapportioned_unobligated": 2404480,
-      "expired_unobligated": 901680,
+      "unobligated_balance": 12210250,
+      "apportioned_unobligated": 9523995,
+      "unapportioned_unobligated": 1953640,
+      "expired_unobligated": 732615,
       "status": "Active"
     },
     {
@@ -458,10 +458,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2024",
       "total_budgetary_resources": 55000000,
-      "unobligated_balance": 3850000,
-      "apportioned_unobligated": 3003000,
-      "unapportioned_unobligated": 616000,
-      "expired_unobligated": 231000,
+      "unobligated_balance": 8250000,
+      "apportioned_unobligated": 6435000,
+      "unapportioned_unobligated": 1320000,
+      "expired_unobligated": 495000,
       "status": "Active"
     },
     {
@@ -472,10 +472,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2025",
       "total_budgetary_resources": 56924999,
-      "unobligated_balance": 9107999,
-      "apportioned_unobligated": 7104239,
-      "unapportioned_unobligated": 1457279,
-      "expired_unobligated": 546481,
+      "unobligated_balance": 6261749,
+      "apportioned_unobligated": 4884164,
+      "unapportioned_unobligated": 1001879,
+      "expired_unobligated": 375706,
       "status": "Active"
     },
     {
@@ -486,10 +486,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2026",
       "total_budgetary_resources": 58850000,
-      "unobligated_balance": 7650500,
-      "apportioned_unobligated": 5967390,
-      "unapportioned_unobligated": 1224080,
-      "expired_unobligated": 459030,
+      "unobligated_balance": 8239000,
+      "apportioned_unobligated": 6426420,
+      "unapportioned_unobligated": 1318240,
+      "expired_unobligated": 494340,
       "status": "Active"
     },
     {
@@ -500,10 +500,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2027",
       "total_budgetary_resources": 60775000,
-      "unobligated_balance": 8508500,
-      "apportioned_unobligated": 6636630,
-      "unapportioned_unobligated": 1361360,
-      "expired_unobligated": 510510,
+      "unobligated_balance": 7900750,
+      "apportioned_unobligated": 6162585,
+      "unapportioned_unobligated": 1264120,
+      "expired_unobligated": 474045,
       "status": "Active"
     },
     {
@@ -514,10 +514,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2024",
       "total_budgetary_resources": 32000000,
-      "unobligated_balance": 2560000,
-      "apportioned_unobligated": 1996800,
-      "unapportioned_unobligated": 409600,
-      "expired_unobligated": 153600,
+      "unobligated_balance": 5120000,
+      "apportioned_unobligated": 3993600,
+      "unapportioned_unobligated": 819200,
+      "expired_unobligated": 307200,
       "status": "Active"
     },
     {
@@ -528,10 +528,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2025",
       "total_budgetary_resources": 33119999,
-      "unobligated_balance": 3974399,
-      "apportioned_unobligated": 3100031,
-      "unapportioned_unobligated": 635903,
-      "expired_unobligated": 238465,
+      "unobligated_balance": 4305599,
+      "apportioned_unobligated": 3358367,
+      "unapportioned_unobligated": 688895,
+      "expired_unobligated": 258337,
       "status": "Active"
     },
     {
@@ -542,10 +542,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2026",
       "total_budgetary_resources": 34240000,
-      "unobligated_balance": 4793600,
-      "apportioned_unobligated": 3739008,
-      "unapportioned_unobligated": 766976,
-      "expired_unobligated": 287616,
+      "unobligated_balance": 5478400,
+      "apportioned_unobligated": 4273152,
+      "unapportioned_unobligated": 876544,
+      "expired_unobligated": 328704,
       "status": "Active"
     },
     {
@@ -556,10 +556,10 @@
       "context": "International Boundary & Water Comm",
       "fy": "2027",
       "total_budgetary_resources": 35360000,
-      "unobligated_balance": 2475200,
-      "apportioned_unobligated": 1930656,
-      "unapportioned_unobligated": 396032,
-      "expired_unobligated": 148512,
+      "unobligated_balance": 3536000,
+      "apportioned_unobligated": 2758080,
+      "unapportioned_unobligated": 565760,
+      "expired_unobligated": 212160,
       "status": "Active"
     },
     {
@@ -570,10 +570,10 @@
       "context": "Bureau of Oceans & Environment",
       "fy": "2024",
       "total_budgetary_resources": 62000000,
-      "unobligated_balance": 7440000,
-      "apportioned_unobligated": 5803200,
-      "unapportioned_unobligated": 1190400,
-      "expired_unobligated": 446400,
+      "unobligated_balance": 6820000,
+      "apportioned_unobligated": 5319600,
+      "unapportioned_unobligated": 1091200,
+      "expired_unobligated": 409200,
       "status": "Active"
     },
     {
@@ -584,10 +584,10 @@
       "context": "Bureau of Oceans & Environment",
       "fy": "2025",
       "total_budgetary_resources": 64169999,
-      "unobligated_balance": 7058699,
-      "apportioned_unobligated": 5505785,
-      "unapportioned_unobligated": 1129391,
-      "expired_unobligated": 423523,
+      "unobligated_balance": 7700399,
+      "apportioned_unobligated": 6006311,
+      "unapportioned_unobligated": 1232063,
+      "expired_unobligated": 462025,
       "status": "Active"
     },
     {
@@ -598,10 +598,10 @@
       "context": "Bureau of Oceans & Environment",
       "fy": "2026",
       "total_budgetary_resources": 66340000,
-      "unobligated_balance": 7960800,
-      "apportioned_unobligated": 6209424,
-      "unapportioned_unobligated": 1273728,
-      "expired_unobligated": 477648,
+      "unobligated_balance": 9287600,
+      "apportioned_unobligated": 7244328,
+      "unapportioned_unobligated": 1486016,
+      "expired_unobligated": 557256,
       "status": "Active"
     },
     {
@@ -612,10 +612,10 @@
       "context": "Bureau of Oceans & Environment",
       "fy": "2027",
       "total_budgetary_resources": 68510000,
-      "unobligated_balance": 8906300,
-      "apportioned_unobligated": 6946914,
-      "unapportioned_unobligated": 1425008,
-      "expired_unobligated": 534378,
+      "unobligated_balance": 8221200,
+      "apportioned_unobligated": 6412536,
+      "unapportioned_unobligated": 1315392,
+      "expired_unobligated": 493272,
       "status": "Active"
     },
     {
@@ -626,10 +626,10 @@
       "context": "Overseas Buildings Operations",
       "fy": "2024",
       "total_budgetary_resources": 1980000000,
-      "unobligated_balance": 198000000,
-      "apportioned_unobligated": 154440000,
-      "unapportioned_unobligated": 31680000,
-      "expired_unobligated": 11880000,
+      "unobligated_balance": 217800000,
+      "apportioned_unobligated": 169884000,
+      "unapportioned_unobligated": 34848000,
+      "expired_unobligated": 13068000,
       "status": "Active"
     },
     {
@@ -640,10 +640,10 @@
       "context": "Overseas Buildings Operations",
       "fy": "2025",
       "total_budgetary_resources": 2049299999,
-      "unobligated_balance": 286901999,
-      "apportioned_unobligated": 223783559,
-      "unapportioned_unobligated": 45904319,
-      "expired_unobligated": 17214121,
+      "unobligated_balance": 184436999,
+      "apportioned_unobligated": 143860859,
+      "unapportioned_unobligated": 29509919,
+      "expired_unobligated": 11066221,
       "status": "Active"
     },
     {
@@ -654,10 +654,10 @@
       "context": "Overseas Buildings Operations",
       "fy": "2026",
       "total_budgetary_resources": 2118600000,
-      "unobligated_balance": 211860000,
-      "apportioned_unobligated": 165250800,
-      "unapportioned_unobligated": 33897600,
-      "expired_unobligated": 12711600,
+      "unobligated_balance": 148302000,
+      "apportioned_unobligated": 115675560,
+      "unapportioned_unobligated": 23728320,
+      "expired_unobligated": 8898120,
       "status": "Active"
     },
     {
@@ -668,10 +668,10 @@
       "context": "Overseas Buildings Operations",
       "fy": "2027",
       "total_budgetary_resources": 2187900000,
-      "unobligated_balance": 328185000,
-      "apportioned_unobligated": 255984300,
-      "unapportioned_unobligated": 52509600,
-      "expired_unobligated": 19691100,
+      "unobligated_balance": 306306000,
+      "apportioned_unobligated": 238918680,
+      "unapportioned_unobligated": 49008960,
+      "expired_unobligated": 18378360,
       "status": "Active"
     },
     {
@@ -682,10 +682,10 @@
       "context": "Bureau of Diplomatic Security",
       "fy": "2024",
       "total_budgetary_resources": 38000000,
-      "unobligated_balance": 3800000,
-      "apportioned_unobligated": 2964000,
-      "unapportioned_unobligated": 608000,
-      "expired_unobligated": 228000,
+      "unobligated_balance": 4940000,
+      "apportioned_unobligated": 3853200,
+      "unapportioned_unobligated": 790400,
+      "expired_unobligated": 296400,
       "status": "Active"
     },
     {
@@ -696,10 +696,10 @@
       "context": "Bureau of Diplomatic Security",
       "fy": "2025",
       "total_budgetary_resources": 39330000,
-      "unobligated_balance": 6292800,
-      "apportioned_unobligated": 4908384,
-      "unapportioned_unobligated": 1006848,
-      "expired_unobligated": 377568,
+      "unobligated_balance": 3539700,
+      "apportioned_unobligated": 2760966,
+      "unapportioned_unobligated": 566352,
+      "expired_unobligated": 212382,
       "status": "Active"
     },
     {
@@ -710,10 +710,10 @@
       "context": "Bureau of Diplomatic Security",
       "fy": "2026",
       "total_budgetary_resources": 40660000,
-      "unobligated_balance": 4066000,
-      "apportioned_unobligated": 3171480,
-      "unapportioned_unobligated": 650560,
-      "expired_unobligated": 243960,
+      "unobligated_balance": 3252800,
+      "apportioned_unobligated": 2537184,
+      "unapportioned_unobligated": 520448,
+      "expired_unobligated": 195168,
       "status": "Active"
     },
     {
@@ -724,10 +724,10 @@
       "context": "Bureau of Diplomatic Security",
       "fy": "2027",
       "total_budgetary_resources": 41990000,
-      "unobligated_balance": 5878600,
-      "apportioned_unobligated": 4585308,
-      "unapportioned_unobligated": 940576,
-      "expired_unobligated": 352716,
+      "unobligated_balance": 5038800,
+      "apportioned_unobligated": 3930264,
+      "unapportioned_unobligated": 806208,
+      "expired_unobligated": 302328,
       "status": "Active"
     },
     {
@@ -738,10 +738,10 @@
       "context": "Bureau of Educational & Cultural Affairs",
       "fy": "2024",
       "total_budgetary_resources": 775000000,
-      "unobligated_balance": 93000000,
-      "apportioned_unobligated": 72540000,
-      "unapportioned_unobligated": 14880000,
-      "expired_unobligated": 5580000,
+      "unobligated_balance": 77500000,
+      "apportioned_unobligated": 60450000,
+      "unapportioned_unobligated": 12400000,
+      "expired_unobligated": 4650000,
       "status": "Active"
     },
     {
@@ -752,10 +752,10 @@
       "context": "Bureau of Educational & Cultural Affairs",
       "fy": "2025",
       "total_budgetary_resources": 802124999,
-      "unobligated_balance": 112297499,
-      "apportioned_unobligated": 87592049,
-      "unapportioned_unobligated": 17967599,
-      "expired_unobligated": 6737851,
+      "unobligated_balance": 72191249,
+      "apportioned_unobligated": 56309174,
+      "unapportioned_unobligated": 11550599,
+      "expired_unobligated": 4331476,
       "status": "Active"
     },
     {
@@ -766,10 +766,10 @@
       "context": "Bureau of Educational & Cultural Affairs",
       "fy": "2026",
       "total_budgetary_resources": 829250000,
-      "unobligated_balance": 132680000,
-      "apportioned_unobligated": 103490400,
-      "unapportioned_unobligated": 21228800,
-      "expired_unobligated": 7960800,
+      "unobligated_balance": 91217500,
+      "apportioned_unobligated": 71149650,
+      "unapportioned_unobligated": 14594800,
+      "expired_unobligated": 5473050,
       "status": "Active"
     },
     {
@@ -780,10 +780,10 @@
       "context": "Bureau of Educational & Cultural Affairs",
       "fy": "2027",
       "total_budgetary_resources": 856375000,
-      "unobligated_balance": 119892500,
-      "apportioned_unobligated": 93516150,
-      "unapportioned_unobligated": 19182800,
-      "expired_unobligated": 7193550,
+      "unobligated_balance": 128456250,
+      "apportioned_unobligated": 100195875,
+      "unapportioned_unobligated": 20553000,
+      "expired_unobligated": 7707375,
       "status": "Active"
     },
     {
@@ -794,10 +794,10 @@
       "context": "Core State Dept Operations",
       "fy": "2024",
       "total_budgetary_resources": 3850000000,
-      "unobligated_balance": 577500000,
-      "apportioned_unobligated": 450450000,
-      "unapportioned_unobligated": 92400000,
-      "expired_unobligated": 34650000,
+      "unobligated_balance": 385000000,
+      "apportioned_unobligated": 300300000,
+      "unapportioned_unobligated": 61600000,
+      "expired_unobligated": 23100000,
       "status": "Active"
     },
     {
@@ -808,10 +808,10 @@
       "context": "Core State Dept Operations",
       "fy": "2025",
       "total_budgetary_resources": 3984749999,
-      "unobligated_balance": 637559999,
-      "apportioned_unobligated": 497296799,
-      "unapportioned_unobligated": 102009599,
-      "expired_unobligated": 38253601,
+      "unobligated_balance": 398474999,
+      "apportioned_unobligated": 310810499,
+      "unapportioned_unobligated": 63755999,
+      "expired_unobligated": 23908501,
       "status": "Active"
     },
     {
@@ -836,10 +836,10 @@
       "context": "Core State Dept Operations",
       "fy": "2027",
       "total_budgetary_resources": 4254250000,
-      "unobligated_balance": 595595000,
-      "apportioned_unobligated": 464564100,
-      "unapportioned_unobligated": 95295200,
-      "expired_unobligated": 35735700,
+      "unobligated_balance": 382882500,
+      "apportioned_unobligated": 298648350,
+      "unapportioned_unobligated": 61261200,
+      "expired_unobligated": 22972950,
       "status": "Active"
     },
     {
@@ -850,10 +850,10 @@
       "context": "Independent State Dept Oversight",
       "fy": "2024",
       "total_budgetary_resources": 130000000,
-      "unobligated_balance": 11700000,
-      "apportioned_unobligated": 9126000,
-      "unapportioned_unobligated": 1872000,
-      "expired_unobligated": 702000,
+      "unobligated_balance": 15600000,
+      "apportioned_unobligated": 12168000,
+      "unapportioned_unobligated": 2496000,
+      "expired_unobligated": 936000,
       "status": "Active"
     },
     {
@@ -864,10 +864,10 @@
       "context": "Independent State Dept Oversight",
       "fy": "2025",
       "total_budgetary_resources": 134550000,
-      "unobligated_balance": 12109500,
-      "apportioned_unobligated": 9445410,
-      "unapportioned_unobligated": 1937520,
-      "expired_unobligated": 726570,
+      "unobligated_balance": 21528000,
+      "apportioned_unobligated": 16791840,
+      "unapportioned_unobligated": 3444480,
+      "expired_unobligated": 1291680,
       "status": "Active"
     },
     {
@@ -878,10 +878,10 @@
       "context": "Independent State Dept Oversight",
       "fy": "2026",
       "total_budgetary_resources": 139100000,
-      "unobligated_balance": 22256000,
-      "apportioned_unobligated": 17359680,
-      "unapportioned_unobligated": 3560960,
-      "expired_unobligated": 1335360,
+      "unobligated_balance": 9737000,
+      "apportioned_unobligated": 7594860,
+      "unapportioned_unobligated": 1557920,
+      "expired_unobligated": 584220,
       "status": "Active"
     },
     {
@@ -892,10 +892,10 @@
       "context": "Independent State Dept Oversight",
       "fy": "2027",
       "total_budgetary_resources": 143650000,
-      "unobligated_balance": 18674500,
-      "apportioned_unobligated": 14566110,
-      "unapportioned_unobligated": 2987920,
-      "expired_unobligated": 1120470,
+      "unobligated_balance": 10055500,
+      "apportioned_unobligated": 7843290,
+      "unapportioned_unobligated": 1608880,
+      "expired_unobligated": 603330,
       "status": "Active"
     },
     {
@@ -906,10 +906,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2024",
       "total_budgetary_resources": 1480000000,
-      "unobligated_balance": 222000000,
-      "apportioned_unobligated": 173160000,
-      "unapportioned_unobligated": 35520000,
-      "expired_unobligated": 13320000,
+      "unobligated_balance": 103600000,
+      "apportioned_unobligated": 80808000,
+      "unapportioned_unobligated": 16576000,
+      "expired_unobligated": 6216000,
       "status": "Active"
     },
     {
@@ -920,10 +920,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2025",
       "total_budgetary_resources": 1531800000,
-      "unobligated_balance": 214452000,
-      "apportioned_unobligated": 167272560,
-      "unapportioned_unobligated": 34312320,
-      "expired_unobligated": 12867120,
+      "unobligated_balance": 245088000,
+      "apportioned_unobligated": 191168640,
+      "unapportioned_unobligated": 39214080,
+      "expired_unobligated": 14705280,
       "status": "Active"
     },
     {
@@ -934,10 +934,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2026",
       "total_budgetary_resources": 1583600000,
-      "unobligated_balance": 142524000,
-      "apportioned_unobligated": 111168720,
-      "unapportioned_unobligated": 22803840,
-      "expired_unobligated": 8551440,
+      "unobligated_balance": 253376000,
+      "apportioned_unobligated": 197633280,
+      "unapportioned_unobligated": 40540160,
+      "expired_unobligated": 15202560,
       "status": "Active"
     },
     {
@@ -948,10 +948,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2027",
       "total_budgetary_resources": 1635400000,
-      "unobligated_balance": 212602000,
-      "apportioned_unobligated": 165829560,
-      "unapportioned_unobligated": 34016320,
-      "expired_unobligated": 12756120,
+      "unobligated_balance": 130832000,
+      "apportioned_unobligated": 102048960,
+      "unapportioned_unobligated": 20933120,
+      "expired_unobligated": 7849920,
       "status": "Active"
     },
     {
@@ -962,10 +962,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2024",
       "total_budgetary_resources": 1260000000,
-      "unobligated_balance": 138600000,
-      "apportioned_unobligated": 108108000,
-      "unapportioned_unobligated": 22176000,
-      "expired_unobligated": 8316000,
+      "unobligated_balance": 201600000,
+      "apportioned_unobligated": 157248000,
+      "unapportioned_unobligated": 32256000,
+      "expired_unobligated": 12096000,
       "status": "Active"
     },
     {
@@ -976,10 +976,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2025",
       "total_budgetary_resources": 1304100000,
-      "unobligated_balance": 182574000,
-      "apportioned_unobligated": 142407720,
-      "unapportioned_unobligated": 29211840,
-      "expired_unobligated": 10954440,
+      "unobligated_balance": 169533000,
+      "apportioned_unobligated": 132235740,
+      "unapportioned_unobligated": 27125280,
+      "expired_unobligated": 10171980,
       "status": "Active"
     },
     {
@@ -1004,10 +1004,10 @@
       "context": "Bureau of Intl Organization Affairs",
       "fy": "2027",
       "total_budgetary_resources": 1392300000,
-      "unobligated_balance": 194922000,
-      "apportioned_unobligated": 152039160,
-      "unapportioned_unobligated": 31187520,
-      "expired_unobligated": 11695320,
+      "unobligated_balance": 222768000,
+      "apportioned_unobligated": 173759040,
+      "unapportioned_unobligated": 35642880,
+      "expired_unobligated": 13366080,
       "status": "Active"
     },
     {
@@ -1018,10 +1018,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2024",
       "total_budgetary_resources": 12000000,
-      "unobligated_balance": 1920000,
-      "apportioned_unobligated": 1497600,
-      "unapportioned_unobligated": 307200,
-      "expired_unobligated": 115200,
+      "unobligated_balance": 1440000,
+      "apportioned_unobligated": 1123200,
+      "unapportioned_unobligated": 230400,
+      "expired_unobligated": 86400,
       "status": "Active"
     },
     {
@@ -1032,10 +1032,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2025",
       "total_budgetary_resources": 12419999,
-      "unobligated_balance": 1614599,
-      "apportioned_unobligated": 1259387,
-      "unapportioned_unobligated": 258335,
-      "expired_unobligated": 96877,
+      "unobligated_balance": 1738799,
+      "apportioned_unobligated": 1356263,
+      "unapportioned_unobligated": 278207,
+      "expired_unobligated": 104329,
       "status": "Active"
     },
     {
@@ -1046,10 +1046,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2026",
       "total_budgetary_resources": 12840000,
-      "unobligated_balance": 1412400,
-      "apportioned_unobligated": 1101672,
-      "unapportioned_unobligated": 225984,
-      "expired_unobligated": 84744,
+      "unobligated_balance": 2054400,
+      "apportioned_unobligated": 1602432,
+      "unapportioned_unobligated": 328704,
+      "expired_unobligated": 123264,
       "status": "Active"
     },
     {
@@ -1060,10 +1060,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2027",
       "total_budgetary_resources": 13260000,
-      "unobligated_balance": 1458600,
-      "apportioned_unobligated": 1137708,
-      "unapportioned_unobligated": 233376,
-      "expired_unobligated": 87516,
+      "unobligated_balance": 1193400,
+      "apportioned_unobligated": 930852,
+      "unapportioned_unobligated": 190944,
+      "expired_unobligated": 71604,
       "status": "Active"
     },
     {
@@ -1074,10 +1074,10 @@
       "context": "Foreign Exchange Rate Fluctuations",
       "fy": "2024",
       "total_budgetary_resources": 25000000,
-      "unobligated_balance": 3000000,
-      "apportioned_unobligated": 2340000,
-      "unapportioned_unobligated": 480000,
-      "expired_unobligated": 180000,
+      "unobligated_balance": 2750000,
+      "apportioned_unobligated": 2145000,
+      "unapportioned_unobligated": 440000,
+      "expired_unobligated": 165000,
       "status": "Active"
     },
     {
@@ -1088,10 +1088,10 @@
       "context": "Foreign Exchange Rate Fluctuations",
       "fy": "2025",
       "total_budgetary_resources": 25874999,
-      "unobligated_balance": 3363749,
-      "apportioned_unobligated": 2623724,
-      "unapportioned_unobligated": 538199,
-      "expired_unobligated": 201826,
+      "unobligated_balance": 2587499,
+      "apportioned_unobligated": 2018249,
+      "unapportioned_unobligated": 413999,
+      "expired_unobligated": 155251,
       "status": "Active"
     },
     {
@@ -1102,10 +1102,10 @@
       "context": "Foreign Exchange Rate Fluctuations",
       "fy": "2026",
       "total_budgetary_resources": 26750000,
-      "unobligated_balance": 2942500,
-      "apportioned_unobligated": 2295150,
-      "unapportioned_unobligated": 470800,
-      "expired_unobligated": 176550,
+      "unobligated_balance": 3210000,
+      "apportioned_unobligated": 2503800,
+      "unapportioned_unobligated": 513600,
+      "expired_unobligated": 192600,
       "status": "Active"
     },
     {
@@ -1116,10 +1116,10 @@
       "context": "Foreign Exchange Rate Fluctuations",
       "fy": "2027",
       "total_budgetary_resources": 27625000,
-      "unobligated_balance": 2210000,
-      "apportioned_unobligated": 1723800,
-      "unapportioned_unobligated": 353600,
-      "expired_unobligated": 132600,
+      "unobligated_balance": 2486250,
+      "apportioned_unobligated": 1939275,
+      "unapportioned_unobligated": 397800,
+      "expired_unobligated": 149175,
       "status": "Active"
     },
     {
@@ -1130,10 +1130,10 @@
       "context": "PEPFAR Coordinator",
       "fy": "2024",
       "total_budgetary_resources": 5720000000,
-      "unobligated_balance": 743600000,
-      "apportioned_unobligated": 580008000,
-      "unapportioned_unobligated": 118976000,
-      "expired_unobligated": 44616000,
+      "unobligated_balance": 915200000,
+      "apportioned_unobligated": 713856000,
+      "unapportioned_unobligated": 146432000,
+      "expired_unobligated": 54912000,
       "status": "Active"
     },
     {
@@ -1144,10 +1144,10 @@
       "context": "PEPFAR Coordinator",
       "fy": "2025",
       "total_budgetary_resources": 5920200000,
-      "unobligated_balance": 651222000,
-      "apportioned_unobligated": 507953160,
-      "unapportioned_unobligated": 104195520,
-      "expired_unobligated": 39073320,
+      "unobligated_balance": 888030000,
+      "apportioned_unobligated": 692663400,
+      "unapportioned_unobligated": 142084800,
+      "expired_unobligated": 53281800,
       "status": "Active"
     },
     {
@@ -1158,10 +1158,10 @@
       "context": "PEPFAR Coordinator",
       "fy": "2026",
       "total_budgetary_resources": 6120400000,
-      "unobligated_balance": 428428000,
-      "apportioned_unobligated": 334173840,
-      "unapportioned_unobligated": 68548480,
-      "expired_unobligated": 25705680,
+      "unobligated_balance": 673244000,
+      "apportioned_unobligated": 525130320,
+      "unapportioned_unobligated": 107719040,
+      "expired_unobligated": 40394640,
       "status": "Active"
     },
     {
@@ -1186,10 +1186,10 @@
       "context": "ISN, CT, and PM Bureaus",
       "fy": "2024",
       "total_budgetary_resources": 890000000,
-      "unobligated_balance": 133500000,
-      "apportioned_unobligated": 104130000,
-      "unapportioned_unobligated": 21360000,
-      "expired_unobligated": 8010000,
+      "unobligated_balance": 106800000,
+      "apportioned_unobligated": 83304000,
+      "unapportioned_unobligated": 17088000,
+      "expired_unobligated": 6408000,
       "status": "Active"
     },
     {
@@ -1200,10 +1200,10 @@
       "context": "ISN, CT, and PM Bureaus",
       "fy": "2025",
       "total_budgetary_resources": 921149999,
-      "unobligated_balance": 82903499,
-      "apportioned_unobligated": 64664729,
-      "unapportioned_unobligated": 13264559,
-      "expired_unobligated": 4974211,
+      "unobligated_balance": 73691999,
+      "apportioned_unobligated": 57479759,
+      "unapportioned_unobligated": 11790719,
+      "expired_unobligated": 4421521,
       "status": "Active"
     },
     {
@@ -1214,10 +1214,10 @@
       "context": "ISN, CT, and PM Bureaus",
       "fy": "2026",
       "total_budgetary_resources": 952300000,
-      "unobligated_balance": 85707000,
-      "apportioned_unobligated": 66851460,
-      "unapportioned_unobligated": 13713120,
-      "expired_unobligated": 5142420,
+      "unobligated_balance": 123799000,
+      "apportioned_unobligated": 96563220,
+      "unapportioned_unobligated": 19807840,
+      "expired_unobligated": 7427940,
       "status": "Active"
     },
     {
@@ -1228,10 +1228,10 @@
       "context": "ISN, CT, and PM Bureaus",
       "fy": "2027",
       "total_budgetary_resources": 983450000,
-      "unobligated_balance": 127848500,
-      "apportioned_unobligated": 99721830,
-      "unapportioned_unobligated": 20455760,
-      "expired_unobligated": 7670910,
+      "unobligated_balance": 157352000,
+      "apportioned_unobligated": 122734560,
+      "unapportioned_unobligated": 25176320,
+      "expired_unobligated": 9441120,
       "status": "Active"
     },
     {
@@ -1242,10 +1242,10 @@
       "context": "Bureau of Political-Military Affairs",
       "fy": "2024",
       "total_budgetary_resources": 510000000,
-      "unobligated_balance": 51000000,
-      "apportioned_unobligated": 39780000,
-      "unapportioned_unobligated": 8160000,
-      "expired_unobligated": 3060000,
+      "unobligated_balance": 35700000,
+      "apportioned_unobligated": 27846000,
+      "unapportioned_unobligated": 5712000,
+      "expired_unobligated": 2142000,
       "status": "Active"
     },
     {
@@ -1256,10 +1256,10 @@
       "context": "Bureau of Political-Military Affairs",
       "fy": "2025",
       "total_budgetary_resources": 527849999,
-      "unobligated_balance": 68620499,
-      "apportioned_unobligated": 53523989,
-      "unapportioned_unobligated": 10979279,
-      "expired_unobligated": 4117231,
+      "unobligated_balance": 47506499,
+      "apportioned_unobligated": 37055069,
+      "unapportioned_unobligated": 7601039,
+      "expired_unobligated": 2850391,
       "status": "Active"
     },
     {
@@ -1270,10 +1270,10 @@
       "context": "Bureau of Political-Military Affairs",
       "fy": "2026",
       "total_budgetary_resources": 545700000,
-      "unobligated_balance": 60027000,
-      "apportioned_unobligated": 46821060,
-      "unapportioned_unobligated": 9604320,
-      "expired_unobligated": 3601620,
+      "unobligated_balance": 65484000,
+      "apportioned_unobligated": 51077520,
+      "unapportioned_unobligated": 10477440,
+      "expired_unobligated": 3929040,
       "status": "Active"
     },
     {
@@ -1284,10 +1284,10 @@
       "context": "Bureau of Political-Military Affairs",
       "fy": "2027",
       "total_budgetary_resources": 563550000,
-      "unobligated_balance": 61990500,
-      "apportioned_unobligated": 48352590,
-      "unapportioned_unobligated": 9918480,
-      "expired_unobligated": 3719430,
+      "unobligated_balance": 67626000,
+      "apportioned_unobligated": 52748280,
+      "unapportioned_unobligated": 10820160,
+      "expired_unobligated": 4057560,
       "status": "Active"
     },
     {
@@ -1298,10 +1298,10 @@
       "context": "Bureau of DRL",
       "fy": "2024",
       "total_budgetary_resources": 340000000,
-      "unobligated_balance": 37400000,
-      "apportioned_unobligated": 29172000,
-      "unapportioned_unobligated": 5984000,
-      "expired_unobligated": 2244000,
+      "unobligated_balance": 27200000,
+      "apportioned_unobligated": 21216000,
+      "unapportioned_unobligated": 4352000,
+      "expired_unobligated": 1632000,
       "status": "Active"
     },
     {
@@ -1312,10 +1312,10 @@
       "context": "Bureau of DRL",
       "fy": "2025",
       "total_budgetary_resources": 351900000,
-      "unobligated_balance": 24633000,
-      "apportioned_unobligated": 19213740,
-      "unapportioned_unobligated": 3941280,
-      "expired_unobligated": 1477980,
+      "unobligated_balance": 31671000,
+      "apportioned_unobligated": 24703380,
+      "unapportioned_unobligated": 5067360,
+      "expired_unobligated": 1900260,
       "status": "Active"
     },
     {
@@ -1326,10 +1326,10 @@
       "context": "Bureau of DRL",
       "fy": "2026",
       "total_budgetary_resources": 363800000,
-      "unobligated_balance": 58208000,
-      "apportioned_unobligated": 45402240,
-      "unapportioned_unobligated": 9313280,
-      "expired_unobligated": 3492480,
+      "unobligated_balance": 40018000,
+      "apportioned_unobligated": 31214040,
+      "unapportioned_unobligated": 6402880,
+      "expired_unobligated": 2401080,
       "status": "Active"
     },
     {
@@ -1354,10 +1354,10 @@
       "context": "Security Infrastructure Programs",
       "fy": "2024",
       "total_budgetary_resources": 115000000,
-      "unobligated_balance": 12650000,
-      "apportioned_unobligated": 9867000,
-      "unapportioned_unobligated": 2024000,
-      "expired_unobligated": 759000,
+      "unobligated_balance": 8050000,
+      "apportioned_unobligated": 6279000,
+      "unapportioned_unobligated": 1288000,
+      "expired_unobligated": 483000,
       "status": "Active"
     },
     {
@@ -1368,10 +1368,10 @@
       "context": "Security Infrastructure Programs",
       "fy": "2025",
       "total_budgetary_resources": 119024999,
-      "unobligated_balance": 17853749,
-      "apportioned_unobligated": 13925924,
-      "unapportioned_unobligated": 2856599,
-      "expired_unobligated": 1071226,
+      "unobligated_balance": 9521999,
+      "apportioned_unobligated": 7427159,
+      "unapportioned_unobligated": 1523519,
+      "expired_unobligated": 571321,
       "status": "Active"
     },
     {
@@ -1382,10 +1382,10 @@
       "context": "Security Infrastructure Programs",
       "fy": "2026",
       "total_budgetary_resources": 123050000,
-      "unobligated_balance": 8613500,
-      "apportioned_unobligated": 6718530,
-      "unapportioned_unobligated": 1378160,
-      "expired_unobligated": 516810,
+      "unobligated_balance": 9844000,
+      "apportioned_unobligated": 7678320,
+      "unapportioned_unobligated": 1575040,
+      "expired_unobligated": 590640,
       "status": "Active"
     },
     {
@@ -1396,10 +1396,10 @@
       "context": "Security Infrastructure Programs",
       "fy": "2027",
       "total_budgetary_resources": 127075000,
-      "unobligated_balance": 17790500,
-      "apportioned_unobligated": 13876590,
-      "unapportioned_unobligated": 2846480,
-      "expired_unobligated": 1067430,
+      "unobligated_balance": 11436750,
+      "apportioned_unobligated": 8920665,
+      "unapportioned_unobligated": 1829880,
+      "expired_unobligated": 686205,
       "status": "Active"
     },
     {
@@ -1424,10 +1424,10 @@
       "context": "Bureau of PRM",
       "fy": "2025",
       "total_budgetary_resources": 4057199999,
-      "unobligated_balance": 649151999,
-      "apportioned_unobligated": 506338559,
-      "unapportioned_unobligated": 103864319,
-      "expired_unobligated": 38949121,
+      "unobligated_balance": 568007999,
+      "apportioned_unobligated": 443046239,
+      "unapportioned_unobligated": 90881279,
+      "expired_unobligated": 34080481,
       "status": "Active"
     },
     {
@@ -1438,10 +1438,10 @@
       "context": "Bureau of PRM",
       "fy": "2026",
       "total_budgetary_resources": 4194400000,
-      "unobligated_balance": 671104000,
-      "apportioned_unobligated": 523461120,
-      "unapportioned_unobligated": 107376640,
-      "expired_unobligated": 40266240,
+      "unobligated_balance": 335552000,
+      "apportioned_unobligated": 261730560,
+      "unapportioned_unobligated": 53688320,
+      "expired_unobligated": 20133120,
       "status": "Active"
     },
     {
@@ -1452,10 +1452,10 @@
       "context": "Bureau of PRM",
       "fy": "2027",
       "total_budgetary_resources": 4331600000,
-      "unobligated_balance": 519792000,
-      "apportioned_unobligated": 405437760,
-      "unapportioned_unobligated": 83166720,
-      "expired_unobligated": 31187520,
+      "unobligated_balance": 433160000,
+      "apportioned_unobligated": 337864800,
+      "unapportioned_unobligated": 69305600,
+      "expired_unobligated": 25989600,
       "status": "Active"
     },
     {
@@ -1466,10 +1466,10 @@
       "context": "Bureau of PRM",
       "fy": "2024",
       "total_budgetary_resources": 100000000,
-      "unobligated_balance": 16000000,
-      "apportioned_unobligated": 12480000,
-      "unapportioned_unobligated": 2560000,
-      "expired_unobligated": 960000,
+      "unobligated_balance": 10000000,
+      "apportioned_unobligated": 7800000,
+      "unapportioned_unobligated": 1600000,
+      "expired_unobligated": 600000,
       "status": "Active"
     },
     {
@@ -1480,10 +1480,10 @@
       "context": "Bureau of PRM",
       "fy": "2025",
       "total_budgetary_resources": 103499999,
-      "unobligated_balance": 11384999,
-      "apportioned_unobligated": 8880299,
-      "unapportioned_unobligated": 1821599,
-      "expired_unobligated": 683101,
+      "unobligated_balance": 10349999,
+      "apportioned_unobligated": 8072999,
+      "unapportioned_unobligated": 1655999,
+      "expired_unobligated": 621001,
       "status": "Active"
     },
     {
@@ -1494,10 +1494,10 @@
       "context": "Bureau of PRM",
       "fy": "2026",
       "total_budgetary_resources": 107000000,
-      "unobligated_balance": 14980000,
-      "apportioned_unobligated": 11684400,
-      "unapportioned_unobligated": 2396800,
-      "expired_unobligated": 898800,
+      "unobligated_balance": 11770000,
+      "apportioned_unobligated": 9180600,
+      "unapportioned_unobligated": 1883200,
+      "expired_unobligated": 706200,
       "status": "Active"
     },
     {
@@ -1522,10 +1522,10 @@
       "context": "Educational Institution",
       "fy": "2024",
       "total_budgetary_resources": 22000000,
-      "unobligated_balance": 1760000,
-      "apportioned_unobligated": 1372800,
-      "unapportioned_unobligated": 281600,
-      "expired_unobligated": 105600,
+      "unobligated_balance": 2420000,
+      "apportioned_unobligated": 1887600,
+      "unapportioned_unobligated": 387200,
+      "expired_unobligated": 145200,
       "status": "Active"
     },
     {
@@ -1536,10 +1536,10 @@
       "context": "Educational Institution",
       "fy": "2025",
       "total_budgetary_resources": 22770000,
-      "unobligated_balance": 2960100,
-      "apportioned_unobligated": 2308878,
-      "unapportioned_unobligated": 473616,
-      "expired_unobligated": 177606,
+      "unobligated_balance": 2049300,
+      "apportioned_unobligated": 1598454,
+      "unapportioned_unobligated": 327888,
+      "expired_unobligated": 122958,
       "status": "Active"
     },
     {
@@ -1550,10 +1550,10 @@
       "context": "Educational Institution",
       "fy": "2026",
       "total_budgetary_resources": 23540000,
-      "unobligated_balance": 2589400,
-      "apportioned_unobligated": 2019732,
-      "unapportioned_unobligated": 414304,
-      "expired_unobligated": 155364,
+      "unobligated_balance": 3295600,
+      "apportioned_unobligated": 2570568,
+      "unapportioned_unobligated": 527296,
+      "expired_unobligated": 197736,
       "status": "Active"
     },
     {
@@ -1564,10 +1564,10 @@
       "context": "Educational Institution",
       "fy": "2027",
       "total_budgetary_resources": 24310000,
-      "unobligated_balance": 3403400,
-      "apportioned_unobligated": 2654652,
-      "unapportioned_unobligated": 544544,
-      "expired_unobligated": 204204,
+      "unobligated_balance": 3889600,
+      "apportioned_unobligated": 3033888,
+      "unapportioned_unobligated": 622336,
+      "expired_unobligated": 233376,
       "status": "Active"
     },
     {
@@ -1578,10 +1578,10 @@
       "context": "Rule of Law Grantee",
       "fy": "2024",
       "total_budgetary_resources": 20000000,
-      "unobligated_balance": 3200000,
-      "apportioned_unobligated": 2496000,
-      "unapportioned_unobligated": 512000,
-      "expired_unobligated": 192000,
+      "unobligated_balance": 2800000,
+      "apportioned_unobligated": 2184000,
+      "unapportioned_unobligated": 448000,
+      "expired_unobligated": 168000,
       "status": "Active"
     },
     {
@@ -1606,10 +1606,10 @@
       "context": "Rule of Law Grantee",
       "fy": "2026",
       "total_budgetary_resources": 21400000,
-      "unobligated_balance": 1712000,
-      "apportioned_unobligated": 1335360,
-      "unapportioned_unobligated": 273920,
-      "expired_unobligated": 102720,
+      "unobligated_balance": 1926000,
+      "apportioned_unobligated": 1502280,
+      "unapportioned_unobligated": 308160,
+      "expired_unobligated": 115560,
       "status": "Active"
     },
     {
@@ -1634,10 +1634,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2024",
       "total_budgetary_resources": 15000000,
-      "unobligated_balance": 1200000,
-      "apportioned_unobligated": 936000,
-      "unapportioned_unobligated": 192000,
-      "expired_unobligated": 72000,
+      "unobligated_balance": 1950000,
+      "apportioned_unobligated": 1521000,
+      "unapportioned_unobligated": 312000,
+      "expired_unobligated": 117000,
       "status": "Active"
     },
     {
@@ -1648,10 +1648,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2025",
       "total_budgetary_resources": 15524999,
-      "unobligated_balance": 1552499,
-      "apportioned_unobligated": 1210949,
-      "unapportioned_unobligated": 248399,
-      "expired_unobligated": 93151,
+      "unobligated_balance": 2483999,
+      "apportioned_unobligated": 1937519,
+      "unapportioned_unobligated": 397439,
+      "expired_unobligated": 149041,
       "status": "Active"
     },
     {
@@ -1662,10 +1662,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2026",
       "total_budgetary_resources": 16050000,
-      "unobligated_balance": 2568000,
-      "apportioned_unobligated": 2003040,
-      "unapportioned_unobligated": 410880,
-      "expired_unobligated": 154080,
+      "unobligated_balance": 2247000,
+      "apportioned_unobligated": 1752660,
+      "unapportioned_unobligated": 359520,
+      "expired_unobligated": 134820,
       "status": "Active"
     },
     {
@@ -1676,10 +1676,10 @@
       "context": "Bureau of Consular Affairs",
       "fy": "2027",
       "total_budgetary_resources": 16575000,
-      "unobligated_balance": 1326000,
-      "apportioned_unobligated": 1034280,
-      "unapportioned_unobligated": 212160,
-      "expired_unobligated": 79560,
+      "unobligated_balance": 1657500,
+      "apportioned_unobligated": 1292850,
+      "unapportioned_unobligated": 265200,
+      "expired_unobligated": 99450,
       "status": "Active"
     },
     {
@@ -1690,10 +1690,10 @@
       "context": "Shared IT & Administrative Services",
       "fy": "2024",
       "total_budgetary_resources": 410000000,
-      "unobligated_balance": 36900000,
-      "apportioned_unobligated": 28782000,
-      "unapportioned_unobligated": 5904000,
-      "expired_unobligated": 2214000,
+      "unobligated_balance": 57400000,
+      "apportioned_unobligated": 44772000,
+      "unapportioned_unobligated": 9184000,
+      "expired_unobligated": 3444000,
       "status": "Active"
     },
     {
@@ -1704,10 +1704,10 @@
       "context": "Shared IT & Administrative Services",
       "fy": "2025",
       "total_budgetary_resources": 424349999,
-      "unobligated_balance": 59408999,
-      "apportioned_unobligated": 46339019,
-      "unapportioned_unobligated": 9505439,
-      "expired_unobligated": 3564541,
+      "unobligated_balance": 33947999,
+      "apportioned_unobligated": 26479439,
+      "unapportioned_unobligated": 5431679,
+      "expired_unobligated": 2036881,
       "status": "Active"
     },
     {
@@ -1718,10 +1718,10 @@
       "context": "Shared IT & Administrative Services",
       "fy": "2026",
       "total_budgetary_resources": 438700000,
-      "unobligated_balance": 65805000,
-      "apportioned_unobligated": 51327900,
-      "unapportioned_unobligated": 10528800,
-      "expired_unobligated": 3948300,
+      "unobligated_balance": 61418000,
+      "apportioned_unobligated": 47906040,
+      "unapportioned_unobligated": 9826880,
+      "expired_unobligated": 3685080,
       "status": "Active"
     },
     {
@@ -1732,10 +1732,10 @@
       "context": "Shared IT & Administrative Services",
       "fy": "2027",
       "total_budgetary_resources": 453050000,
-      "unobligated_balance": 67957500,
-      "apportioned_unobligated": 53006850,
-      "unapportioned_unobligated": 10873200,
-      "expired_unobligated": 4077450,
+      "unobligated_balance": 49835500,
+      "apportioned_unobligated": 38871690,
+      "unapportioned_unobligated": 7973680,
+      "expired_unobligated": 2990130,
       "status": "Active"
     },
     {
@@ -1746,10 +1746,10 @@
       "context": "DFC Direct Functions",
       "fy": "2024",
       "total_budgetary_resources": 820000000,
-      "unobligated_balance": 114800000,
-      "apportioned_unobligated": 89544000,
-      "unapportioned_unobligated": 18368000,
-      "expired_unobligated": 6888000,
+      "unobligated_balance": 123000000,
+      "apportioned_unobligated": 95940000,
+      "unapportioned_unobligated": 19680000,
+      "expired_unobligated": 7380000,
       "status": "Active"
     },
     {
@@ -1774,10 +1774,10 @@
       "context": "DFC Direct Functions",
       "fy": "2026",
       "total_budgetary_resources": 877400000,
-      "unobligated_balance": 140384000,
-      "apportioned_unobligated": 109499520,
-      "unapportioned_unobligated": 22461440,
-      "expired_unobligated": 8423040,
+      "unobligated_balance": 70192000,
+      "apportioned_unobligated": 54749760,
+      "unapportioned_unobligated": 11230720,
+      "expired_unobligated": 4211520,
       "status": "Active"
     },
     {
@@ -1788,10 +1788,10 @@
       "context": "DFC Direct Functions",
       "fy": "2027",
       "total_budgetary_resources": 906100000,
-      "unobligated_balance": 90610000,
-      "apportioned_unobligated": 70675800,
-      "unapportioned_unobligated": 14497600,
-      "expired_unobligated": 5436600,
+      "unobligated_balance": 144976000,
+      "apportioned_unobligated": 113081280,
+      "unapportioned_unobligated": 23196160,
+      "expired_unobligated": 8698560,
       "status": "Active"
     },
     {
@@ -1802,10 +1802,10 @@
       "context": "DFC Admin & Equity Account",
       "fy": "2024",
       "total_budgetary_resources": 190000000,
-      "unobligated_balance": 15200000,
-      "apportioned_unobligated": 11856000,
-      "unapportioned_unobligated": 2432000,
-      "expired_unobligated": 912000,
+      "unobligated_balance": 17100000,
+      "apportioned_unobligated": 13338000,
+      "unapportioned_unobligated": 2736000,
+      "expired_unobligated": 1026000,
       "status": "Active"
     },
     {
@@ -1816,10 +1816,10 @@
       "context": "DFC Admin & Equity Account",
       "fy": "2025",
       "total_budgetary_resources": 196649999,
-      "unobligated_balance": 15731999,
-      "apportioned_unobligated": 12270959,
-      "unapportioned_unobligated": 2517119,
-      "expired_unobligated": 943921,
+      "unobligated_balance": 13765499,
+      "apportioned_unobligated": 10737089,
+      "unapportioned_unobligated": 2202479,
+      "expired_unobligated": 825931,
       "status": "Active"
     },
     {
@@ -1830,10 +1830,10 @@
       "context": "DFC Admin & Equity Account",
       "fy": "2026",
       "total_budgetary_resources": 203300000,
-      "unobligated_balance": 16264000,
-      "apportioned_unobligated": 12685920,
-      "unapportioned_unobligated": 2602240,
-      "expired_unobligated": 975840,
+      "unobligated_balance": 32528000,
+      "apportioned_unobligated": 25371840,
+      "unapportioned_unobligated": 5204480,
+      "expired_unobligated": 1951680,
       "status": "Active"
     },
     {
@@ -1844,10 +1844,10 @@
       "context": "DFC Admin & Equity Account",
       "fy": "2027",
       "total_budgetary_resources": 209950000,
-      "unobligated_balance": 23094500,
-      "apportioned_unobligated": 18013710,
-      "unapportioned_unobligated": 3695120,
-      "expired_unobligated": 1385670,
+      "unobligated_balance": 25194000,
+      "apportioned_unobligated": 19651320,
+      "unapportioned_unobligated": 4031040,
+      "expired_unobligated": 1511640,
       "status": "Active"
     },
     {
@@ -1872,10 +1872,10 @@
       "context": "M/CIO IT Infrastructure",
       "fy": "2025",
       "total_budgetary_resources": 269100000,
-      "unobligated_balance": 21528000,
-      "apportioned_unobligated": 16791840,
-      "unapportioned_unobligated": 3444480,
-      "expired_unobligated": 1291680,
+      "unobligated_balance": 18837000,
+      "apportioned_unobligated": 14692860,
+      "unapportioned_unobligated": 3013920,
+      "expired_unobligated": 1130220,
       "status": "Active"
     },
     {
@@ -1886,10 +1886,10 @@
       "context": "M/CIO IT Infrastructure",
       "fy": "2026",
       "total_budgetary_resources": 278200000,
-      "unobligated_balance": 30602000,
-      "apportioned_unobligated": 23869560,
-      "unapportioned_unobligated": 4896320,
-      "expired_unobligated": 1836120,
+      "unobligated_balance": 25038000,
+      "apportioned_unobligated": 19529640,
+      "unapportioned_unobligated": 4006080,
+      "expired_unobligated": 1502280,
       "status": "Active"
     },
     {
@@ -1900,10 +1900,10 @@
       "context": "M/CIO IT Infrastructure",
       "fy": "2027",
       "total_budgetary_resources": 287300000,
-      "unobligated_balance": 40222000,
-      "apportioned_unobligated": 31373160,
-      "unapportioned_unobligated": 6435520,
-      "expired_unobligated": 2413320,
+      "unobligated_balance": 43095000,
+      "apportioned_unobligated": 33614100,
+      "unapportioned_unobligated": 6895200,
+      "expired_unobligated": 2585700,
       "status": "Active"
     },
     {
@@ -1914,10 +1914,10 @@
       "context": "Bureau for Europe and Eurasia",
       "fy": "2024",
       "total_budgetary_resources": 870000000,
-      "unobligated_balance": 78300000,
-      "apportioned_unobligated": 61074000,
-      "unapportioned_unobligated": 12528000,
-      "expired_unobligated": 4698000,
+      "unobligated_balance": 113100000,
+      "apportioned_unobligated": 88218000,
+      "unapportioned_unobligated": 18096000,
+      "expired_unobligated": 6786000,
       "status": "Active"
     },
     {
@@ -1928,10 +1928,10 @@
       "context": "Bureau for Europe and Eurasia",
       "fy": "2025",
       "total_budgetary_resources": 900449999,
-      "unobligated_balance": 135067499,
-      "apportioned_unobligated": 105352649,
-      "unapportioned_unobligated": 21610799,
-      "expired_unobligated": 8104051,
+      "unobligated_balance": 90044999,
+      "apportioned_unobligated": 70235099,
+      "unapportioned_unobligated": 14407199,
+      "expired_unobligated": 5402701,
       "status": "Active"
     },
     {
@@ -1942,10 +1942,10 @@
       "context": "Bureau for Europe and Eurasia",
       "fy": "2026",
       "total_budgetary_resources": 930900000,
-      "unobligated_balance": 139635000,
-      "apportioned_unobligated": 108915300,
-      "unapportioned_unobligated": 22341600,
-      "expired_unobligated": 8378100,
+      "unobligated_balance": 130326000,
+      "apportioned_unobligated": 101654280,
+      "unapportioned_unobligated": 20852160,
+      "expired_unobligated": 7819560,
       "status": "Active"
     },
     {
@@ -1956,10 +1956,10 @@
       "context": "Bureau for Europe and Eurasia",
       "fy": "2027",
       "total_budgetary_resources": 961350000,
-      "unobligated_balance": 67294500,
-      "apportioned_unobligated": 52489710,
-      "unapportioned_unobligated": 10767120,
-      "expired_unobligated": 4037670,
+      "unobligated_balance": 144202500,
+      "apportioned_unobligated": 112477950,
+      "unapportioned_unobligated": 23072400,
+      "expired_unobligated": 8652150,
       "status": "Active"
     },
     {
@@ -1970,10 +1970,10 @@
       "context": "Sub-account Tracking",
       "fy": "2024",
       "total_budgetary_resources": 65000000,
-      "unobligated_balance": 4550000,
-      "apportioned_unobligated": 3549000,
-      "unapportioned_unobligated": 728000,
-      "expired_unobligated": 273000,
+      "unobligated_balance": 7150000,
+      "apportioned_unobligated": 5577000,
+      "unapportioned_unobligated": 1144000,
+      "expired_unobligated": 429000,
       "status": "Active"
     },
     {
@@ -1984,10 +1984,10 @@
       "context": "Sub-account Tracking",
       "fy": "2025",
       "total_budgetary_resources": 67275000,
-      "unobligated_balance": 6727500,
-      "apportioned_unobligated": 5247450,
-      "unapportioned_unobligated": 1076400,
-      "expired_unobligated": 403650,
+      "unobligated_balance": 10091250,
+      "apportioned_unobligated": 7871175,
+      "unapportioned_unobligated": 1614600,
+      "expired_unobligated": 605475,
       "status": "Active"
     },
     {
@@ -1998,10 +1998,10 @@
       "context": "Sub-account Tracking",
       "fy": "2026",
       "total_budgetary_resources": 69550000,
-      "unobligated_balance": 9737000,
-      "apportioned_unobligated": 7594860,
-      "unapportioned_unobligated": 1557920,
-      "expired_unobligated": 584220,
+      "unobligated_balance": 6259500,
+      "apportioned_unobligated": 4882410,
+      "unapportioned_unobligated": 1001520,
+      "expired_unobligated": 375570,
       "status": "Active"
     },
     {
@@ -2012,10 +2012,10 @@
       "context": "Sub-account Tracking",
       "fy": "2027",
       "total_budgetary_resources": 71825000,
-      "unobligated_balance": 5027750,
-      "apportioned_unobligated": 3921645,
-      "unapportioned_unobligated": 804440,
-      "expired_unobligated": 301665,
+      "unobligated_balance": 10055500,
+      "apportioned_unobligated": 7843290,
+      "unapportioned_unobligated": 1608880,
+      "expired_unobligated": 603330,
       "status": "Active"
     },
     {
@@ -2026,10 +2026,10 @@
       "context": "M Bureau IT & Shared Services",
       "fy": "2024",
       "total_budgetary_resources": 140000000,
-      "unobligated_balance": 9800000,
-      "apportioned_unobligated": 7644000,
-      "unapportioned_unobligated": 1568000,
-      "expired_unobligated": 588000,
+      "unobligated_balance": 19600000,
+      "apportioned_unobligated": 15288000,
+      "unapportioned_unobligated": 3136000,
+      "expired_unobligated": 1176000,
       "status": "Active"
     },
     {
@@ -2040,10 +2040,10 @@
       "context": "M Bureau IT & Shared Services",
       "fy": "2025",
       "total_budgetary_resources": 144900000,
-      "unobligated_balance": 17388000,
-      "apportioned_unobligated": 13562640,
-      "unapportioned_unobligated": 2782080,
-      "expired_unobligated": 1043280,
+      "unobligated_balance": 13041000,
+      "apportioned_unobligated": 10171980,
+      "unapportioned_unobligated": 2086560,
+      "expired_unobligated": 782460,
       "status": "Active"
     },
     {
@@ -2054,10 +2054,10 @@
       "context": "M Bureau IT & Shared Services",
       "fy": "2026",
       "total_budgetary_resources": 149800000,
-      "unobligated_balance": 20972000,
-      "apportioned_unobligated": 16358160,
-      "unapportioned_unobligated": 3355520,
-      "expired_unobligated": 1258320,
+      "unobligated_balance": 16478000,
+      "apportioned_unobligated": 12852840,
+      "unapportioned_unobligated": 2636480,
+      "expired_unobligated": 988680,
       "status": "Active"
     },
     {
@@ -2068,10 +2068,10 @@
       "context": "M Bureau IT & Shared Services",
       "fy": "2027",
       "total_budgetary_resources": 154700000,
-      "unobligated_balance": 20111000,
-      "apportioned_unobligated": 15686580,
-      "unapportioned_unobligated": 3217760,
-      "expired_unobligated": 1206660,
+      "unobligated_balance": 23205000,
+      "apportioned_unobligated": 18099900,
+      "unapportioned_unobligated": 3712800,
+      "expired_unobligated": 1392300,
       "status": "Active"
     },
     {
@@ -2082,10 +2082,10 @@
       "context": "Core Operating Budget",
       "fy": "2024",
       "total_budgetary_resources": 1680000000,
-      "unobligated_balance": 252000000,
-      "apportioned_unobligated": 196560000,
-      "unapportioned_unobligated": 40320000,
-      "expired_unobligated": 15120000,
+      "unobligated_balance": 218400000,
+      "apportioned_unobligated": 170352000,
+      "unapportioned_unobligated": 34944000,
+      "expired_unobligated": 13104000,
       "status": "Active"
     },
     {
@@ -2096,10 +2096,10 @@
       "context": "Core Operating Budget",
       "fy": "2025",
       "total_budgetary_resources": 1738799999,
-      "unobligated_balance": 226043999,
-      "apportioned_unobligated": 176314319,
-      "unapportioned_unobligated": 36167039,
-      "expired_unobligated": 13562641,
+      "unobligated_balance": 173879999,
+      "apportioned_unobligated": 135626399,
+      "unapportioned_unobligated": 27820799,
+      "expired_unobligated": 10432801,
       "status": "Active"
     },
     {
@@ -2110,10 +2110,10 @@
       "context": "Core Operating Budget",
       "fy": "2026",
       "total_budgetary_resources": 1797600000,
-      "unobligated_balance": 233688000,
-      "apportioned_unobligated": 182276640,
-      "unapportioned_unobligated": 37390080,
-      "expired_unobligated": 14021280,
+      "unobligated_balance": 215712000,
+      "apportioned_unobligated": 168255360,
+      "unapportioned_unobligated": 34513920,
+      "expired_unobligated": 12942720,
       "status": "Active"
     },
     {
@@ -2124,10 +2124,10 @@
       "context": "Core Operating Budget",
       "fy": "2027",
       "total_budgetary_resources": 1856400000,
-      "unobligated_balance": 297024000,
-      "apportioned_unobligated": 231678720,
-      "unapportioned_unobligated": 47523840,
-      "expired_unobligated": 17821440,
+      "unobligated_balance": 241332000,
+      "apportioned_unobligated": 188238960,
+      "unapportioned_unobligated": 38613120,
+      "expired_unobligated": 14479920,
       "status": "Active"
     },
     {
@@ -2138,10 +2138,10 @@
       "context": "Retirement Trust Account",
       "fy": "2024",
       "total_budgetary_resources": 155000000,
-      "unobligated_balance": 10850000,
-      "apportioned_unobligated": 8463000,
-      "unapportioned_unobligated": 1736000,
-      "expired_unobligated": 651000,
+      "unobligated_balance": 18600000,
+      "apportioned_unobligated": 14508000,
+      "unapportioned_unobligated": 2976000,
+      "expired_unobligated": 1116000,
       "status": "Active"
     },
     {
@@ -2152,10 +2152,10 @@
       "context": "Retirement Trust Account",
       "fy": "2025",
       "total_budgetary_resources": 160425000,
-      "unobligated_balance": 25668000,
-      "apportioned_unobligated": 20021040,
-      "unapportioned_unobligated": 4106880,
-      "expired_unobligated": 1540080,
+      "unobligated_balance": 24063750,
+      "apportioned_unobligated": 18769725,
+      "unapportioned_unobligated": 3850200,
+      "expired_unobligated": 1443825,
       "status": "Active"
     },
     {
@@ -2166,10 +2166,10 @@
       "context": "Retirement Trust Account",
       "fy": "2026",
       "total_budgetary_resources": 165850000,
-      "unobligated_balance": 23219000,
-      "apportioned_unobligated": 18110820,
-      "unapportioned_unobligated": 3715040,
-      "expired_unobligated": 1393140,
+      "unobligated_balance": 19902000,
+      "apportioned_unobligated": 15523560,
+      "unapportioned_unobligated": 3184320,
+      "expired_unobligated": 1194120,
       "status": "Active"
     },
     {
@@ -2194,10 +2194,10 @@
       "context": "Independent Oversight",
       "fy": "2024",
       "total_budgetary_resources": 98000000,
-      "unobligated_balance": 9800000,
-      "apportioned_unobligated": 7644000,
-      "unapportioned_unobligated": 1568000,
-      "expired_unobligated": 588000,
+      "unobligated_balance": 11760000,
+      "apportioned_unobligated": 9172800,
+      "unapportioned_unobligated": 1881600,
+      "expired_unobligated": 705600,
       "status": "Active"
     },
     {
@@ -2208,10 +2208,10 @@
       "context": "Independent Oversight",
       "fy": "2025",
       "total_budgetary_resources": 101429999,
-      "unobligated_balance": 11157299,
-      "apportioned_unobligated": 8702693,
-      "unapportioned_unobligated": 1785167,
-      "expired_unobligated": 669439,
+      "unobligated_balance": 16228799,
+      "apportioned_unobligated": 12658463,
+      "unapportioned_unobligated": 2596607,
+      "expired_unobligated": 973729,
       "status": "Active"
     },
     {
@@ -2222,10 +2222,10 @@
       "context": "Independent Oversight",
       "fy": "2026",
       "total_budgetary_resources": 104860000,
-      "unobligated_balance": 10486000,
-      "apportioned_unobligated": 8179080,
-      "unapportioned_unobligated": 1677760,
-      "expired_unobligated": 629160,
+      "unobligated_balance": 14680400,
+      "apportioned_unobligated": 11450712,
+      "unapportioned_unobligated": 2348864,
+      "expired_unobligated": 880824,
       "status": "Active"
     },
     {
@@ -2236,10 +2236,10 @@
       "context": "Independent Oversight",
       "fy": "2027",
       "total_budgetary_resources": 108290000,
-      "unobligated_balance": 10829000,
-      "apportioned_unobligated": 8446620,
-      "unapportioned_unobligated": 1732640,
-      "expired_unobligated": 649740,
+      "unobligated_balance": 16243500,
+      "apportioned_unobligated": 12669930,
+      "unapportioned_unobligated": 2598960,
+      "expired_unobligated": 974610,
       "status": "Active"
     },
     {
@@ -2250,10 +2250,10 @@
       "context": "Bureau for CPS",
       "fy": "2024",
       "total_budgetary_resources": 60000000,
-      "unobligated_balance": 8400000,
-      "apportioned_unobligated": 6552000,
-      "unapportioned_unobligated": 1344000,
-      "expired_unobligated": 504000,
+      "unobligated_balance": 4800000,
+      "apportioned_unobligated": 3744000,
+      "unapportioned_unobligated": 768000,
+      "expired_unobligated": 288000,
       "status": "Active"
     },
     {
@@ -2264,10 +2264,10 @@
       "context": "Bureau for CPS",
       "fy": "2025",
       "total_budgetary_resources": 62099999,
-      "unobligated_balance": 6209999,
-      "apportioned_unobligated": 4843799,
-      "unapportioned_unobligated": 993599,
-      "expired_unobligated": 372601,
+      "unobligated_balance": 4346999,
+      "apportioned_unobligated": 3390659,
+      "unapportioned_unobligated": 695519,
+      "expired_unobligated": 260821,
       "status": "Active"
     },
     {
@@ -2278,10 +2278,10 @@
       "context": "Bureau for CPS",
       "fy": "2026",
       "total_budgetary_resources": 64200000,
-      "unobligated_balance": 7704000,
-      "apportioned_unobligated": 6009120,
-      "unapportioned_unobligated": 1232640,
-      "expired_unobligated": 462240,
+      "unobligated_balance": 7062000,
+      "apportioned_unobligated": 5508360,
+      "unapportioned_unobligated": 1129920,
+      "expired_unobligated": 423720,
       "status": "Active"
     },
     {
@@ -2292,10 +2292,10 @@
       "context": "Bureau for CPS",
       "fy": "2027",
       "total_budgetary_resources": 66300000,
-      "unobligated_balance": 8619000,
-      "apportioned_unobligated": 6722820,
-      "unapportioned_unobligated": 1379040,
-      "expired_unobligated": 517140,
+      "unobligated_balance": 7956000,
+      "apportioned_unobligated": 6205680,
+      "unapportioned_unobligated": 1272960,
+      "expired_unobligated": 477360,
       "status": "Active"
     },
     {
@@ -2306,10 +2306,10 @@
       "context": "Sustainable Development Programs",
       "fy": "2024",
       "total_budgetary_resources": 4350000000,
-      "unobligated_balance": 609000000,
-      "apportioned_unobligated": 475020000,
-      "unapportioned_unobligated": 97440000,
-      "expired_unobligated": 36540000,
+      "unobligated_balance": 652500000,
+      "apportioned_unobligated": 508950000,
+      "unapportioned_unobligated": 104400000,
+      "expired_unobligated": 39150000,
       "status": "Active"
     },
     {
@@ -2320,10 +2320,10 @@
       "context": "Sustainable Development Programs",
       "fy": "2025",
       "total_budgetary_resources": 4502250000,
-      "unobligated_balance": 720360000,
-      "apportioned_unobligated": 561880800,
-      "unapportioned_unobligated": 115257600,
-      "expired_unobligated": 43221600,
+      "unobligated_balance": 450225000,
+      "apportioned_unobligated": 351175500,
+      "unapportioned_unobligated": 72036000,
+      "expired_unobligated": 27013500,
       "status": "Active"
     },
     {
@@ -2334,10 +2334,10 @@
       "context": "Sustainable Development Programs",
       "fy": "2026",
       "total_budgetary_resources": 4654500000,
-      "unobligated_balance": 372360000,
-      "apportioned_unobligated": 290440800,
-      "unapportioned_unobligated": 59577600,
-      "expired_unobligated": 22341600,
+      "unobligated_balance": 651630000,
+      "apportioned_unobligated": 508271400,
+      "unapportioned_unobligated": 104260800,
+      "expired_unobligated": 39097800,
       "status": "Active"
     },
     {
@@ -2348,10 +2348,10 @@
       "context": "Sustainable Development Programs",
       "fy": "2027",
       "total_budgetary_resources": 4806750000,
-      "unobligated_balance": 480675000,
-      "apportioned_unobligated": 374926500,
-      "unapportioned_unobligated": 76908000,
-      "expired_unobligated": 28840500,
+      "unobligated_balance": 769080000,
+      "apportioned_unobligated": 599882400,
+      "unapportioned_unobligated": 123052800,
+      "expired_unobligated": 46144800,
       "status": "Active"
     },
     {
@@ -2362,10 +2362,10 @@
       "context": "Office of Transition Initiatives",
       "fy": "2024",
       "total_budgetary_resources": 105000000,
-      "unobligated_balance": 16800000,
-      "apportioned_unobligated": 13104000,
-      "unapportioned_unobligated": 2688000,
-      "expired_unobligated": 1008000,
+      "unobligated_balance": 10500000,
+      "apportioned_unobligated": 8190000,
+      "unapportioned_unobligated": 1680000,
+      "expired_unobligated": 630000,
       "status": "Active"
     },
     {
@@ -2376,10 +2376,10 @@
       "context": "Office of Transition Initiatives",
       "fy": "2025",
       "total_budgetary_resources": 108674999,
-      "unobligated_balance": 14127749,
-      "apportioned_unobligated": 11019644,
-      "unapportioned_unobligated": 2260439,
-      "expired_unobligated": 847666,
+      "unobligated_balance": 10867499,
+      "apportioned_unobligated": 8476649,
+      "unapportioned_unobligated": 1738799,
+      "expired_unobligated": 652051,
       "status": "Active"
     },
     {
@@ -2390,10 +2390,10 @@
       "context": "Office of Transition Initiatives",
       "fy": "2026",
       "total_budgetary_resources": 112350000,
-      "unobligated_balance": 14605500,
-      "apportioned_unobligated": 11392290,
-      "unapportioned_unobligated": 2336880,
-      "expired_unobligated": 876330,
+      "unobligated_balance": 8988000,
+      "apportioned_unobligated": 7010640,
+      "unapportioned_unobligated": 1438080,
+      "expired_unobligated": 539280,
       "status": "Active"
     },
     {
@@ -2404,10 +2404,10 @@
       "context": "Office of Transition Initiatives",
       "fy": "2027",
       "total_budgetary_resources": 116025000,
-      "unobligated_balance": 8121750,
-      "apportioned_unobligated": 6334965,
-      "unapportioned_unobligated": 1299480,
-      "expired_unobligated": 487305,
+      "unobligated_balance": 16243500,
+      "apportioned_unobligated": 12669930,
+      "unapportioned_unobligated": 2598960,
+      "expired_unobligated": 974610,
       "status": "Active"
     },
     {
@@ -2432,10 +2432,10 @@
       "context": "Bureau for Global Health",
       "fy": "2025",
       "total_budgetary_resources": 4088249999,
-      "unobligated_balance": 408824999,
-      "apportioned_unobligated": 318883499,
-      "unapportioned_unobligated": 65411999,
-      "expired_unobligated": 24529501,
+      "unobligated_balance": 572354999,
+      "apportioned_unobligated": 446436899,
+      "unapportioned_unobligated": 91576799,
+      "expired_unobligated": 34341301,
       "status": "Active"
     },
     {
@@ -2446,10 +2446,10 @@
       "context": "Bureau for Global Health",
       "fy": "2026",
       "total_budgetary_resources": 4226500000,
-      "unobligated_balance": 591710000,
-      "apportioned_unobligated": 461533800,
-      "unapportioned_unobligated": 94673600,
-      "expired_unobligated": 35502600,
+      "unobligated_balance": 338120000,
+      "apportioned_unobligated": 263733600,
+      "unapportioned_unobligated": 54099200,
+      "expired_unobligated": 20287200,
       "status": "Active"
     },
     {
@@ -2460,10 +2460,10 @@
       "context": "Bureau for Global Health",
       "fy": "2027",
       "total_budgetary_resources": 4364750000,
-      "unobligated_balance": 523770000,
-      "apportioned_unobligated": 408540600,
-      "unapportioned_unobligated": 83803200,
-      "expired_unobligated": 31426200,
+      "unobligated_balance": 567417500,
+      "apportioned_unobligated": 442585650,
+      "unapportioned_unobligated": 90786800,
+      "expired_unobligated": 34045050,
       "status": "Active"
     },
     {
@@ -2474,10 +2474,10 @@
       "context": "Bureau for Humanitarian Assistance",
       "fy": "2024",
       "total_budgetary_resources": 4520000000,
-      "unobligated_balance": 587600000,
-      "apportioned_unobligated": 458328000,
-      "unapportioned_unobligated": 94016000,
-      "expired_unobligated": 35256000,
+      "unobligated_balance": 497200000,
+      "apportioned_unobligated": 387816000,
+      "unapportioned_unobligated": 79552000,
+      "expired_unobligated": 29832000,
       "status": "Active"
     },
     {
@@ -2488,10 +2488,10 @@
       "context": "Bureau for Humanitarian Assistance",
       "fy": "2025",
       "total_budgetary_resources": 4678200000,
-      "unobligated_balance": 608166000,
-      "apportioned_unobligated": 474369480,
-      "unapportioned_unobligated": 97306560,
-      "expired_unobligated": 36489960,
+      "unobligated_balance": 701730000,
+      "apportioned_unobligated": 547349400,
+      "unapportioned_unobligated": 112276800,
+      "expired_unobligated": 42103800,
       "status": "Active"
     },
     {
@@ -2502,10 +2502,10 @@
       "context": "Bureau for Humanitarian Assistance",
       "fy": "2026",
       "total_budgetary_resources": 4836400000,
-      "unobligated_balance": 532004000,
-      "apportioned_unobligated": 414963120,
-      "unapportioned_unobligated": 85120640,
-      "expired_unobligated": 31920240,
+      "unobligated_balance": 580368000,
+      "apportioned_unobligated": 452687040,
+      "unapportioned_unobligated": 92858880,
+      "expired_unobligated": 34822080,
       "status": "Active"
     },
     {
@@ -2516,10 +2516,10 @@
       "context": "Bureau for Humanitarian Assistance",
       "fy": "2027",
       "total_budgetary_resources": 4994600000,
-      "unobligated_balance": 349622000,
-      "apportioned_unobligated": 272705160,
-      "unapportioned_unobligated": 55939520,
-      "expired_unobligated": 20977320,
+      "unobligated_balance": 399568000,
+      "apportioned_unobligated": 311663040,
+      "unapportioned_unobligated": 63930880,
+      "expired_unobligated": 23974080,
       "status": "Active"
     },
     {
@@ -2530,10 +2530,10 @@
       "context": "Sub-account Tracking",
       "fy": "2024",
       "total_budgetary_resources": 90000000,
-      "unobligated_balance": 6300000,
-      "apportioned_unobligated": 4914000,
-      "unapportioned_unobligated": 1008000,
-      "expired_unobligated": 378000,
+      "unobligated_balance": 8100000,
+      "apportioned_unobligated": 6318000,
+      "unapportioned_unobligated": 1296000,
+      "expired_unobligated": 486000,
       "status": "Active"
     },
     {
@@ -2544,10 +2544,10 @@
       "context": "Sub-account Tracking",
       "fy": "2025",
       "total_budgetary_resources": 93150000,
-      "unobligated_balance": 10246500,
-      "apportioned_unobligated": 7992270,
-      "unapportioned_unobligated": 1639440,
-      "expired_unobligated": 614790,
+      "unobligated_balance": 11178000,
+      "apportioned_unobligated": 8718840,
+      "unapportioned_unobligated": 1788480,
+      "expired_unobligated": 670680,
       "status": "Active"
     },
     {
@@ -2558,10 +2558,10 @@
       "context": "Sub-account Tracking",
       "fy": "2026",
       "total_budgetary_resources": 96300000,
-      "unobligated_balance": 11556000,
-      "apportioned_unobligated": 9013680,
-      "unapportioned_unobligated": 1848960,
-      "expired_unobligated": 693360,
+      "unobligated_balance": 13482000,
+      "apportioned_unobligated": 10515960,
+      "unapportioned_unobligated": 2157120,
+      "expired_unobligated": 808920,
       "status": "Active"
     },
     {
@@ -2572,10 +2572,10 @@
       "context": "Sub-account Tracking",
       "fy": "2027",
       "total_budgetary_resources": 99450000,
-      "unobligated_balance": 9945000,
-      "apportioned_unobligated": 7757100,
-      "unapportioned_unobligated": 1591200,
-      "expired_unobligated": 596700,
+      "unobligated_balance": 14917500,
+      "apportioned_unobligated": 11635650,
+      "unapportioned_unobligated": 2386800,
+      "expired_unobligated": 895050,
       "status": "Active"
     },
     {
@@ -2586,10 +2586,10 @@
       "context": "Strategic Economic Aid",
       "fy": "2024",
       "total_budgetary_resources": 3620000000,
-      "unobligated_balance": 362000000,
-      "apportioned_unobligated": 282360000,
-      "unapportioned_unobligated": 57920000,
-      "expired_unobligated": 21720000,
+      "unobligated_balance": 253400000,
+      "apportioned_unobligated": 197652000,
+      "unapportioned_unobligated": 40544000,
+      "expired_unobligated": 15204000,
       "status": "Active"
     },
     {
@@ -2600,10 +2600,10 @@
       "context": "Strategic Economic Aid",
       "fy": "2025",
       "total_budgetary_resources": 3746699999,
-      "unobligated_balance": 299735999,
-      "apportioned_unobligated": 233794079,
-      "unapportioned_unobligated": 47957759,
-      "expired_unobligated": 17984161,
+      "unobligated_balance": 562004999,
+      "apportioned_unobligated": 438363899,
+      "unapportioned_unobligated": 89920799,
+      "expired_unobligated": 33720301,
       "status": "Active"
     },
     {
@@ -2614,10 +2614,10 @@
       "context": "Strategic Economic Aid",
       "fy": "2026",
       "total_budgetary_resources": 3873400000,
-      "unobligated_balance": 542276000,
-      "apportioned_unobligated": 422975280,
-      "unapportioned_unobligated": 86764160,
-      "expired_unobligated": 32536560,
+      "unobligated_balance": 581010000,
+      "apportioned_unobligated": 453187800,
+      "unapportioned_unobligated": 92961600,
+      "expired_unobligated": 34860600,
       "status": "Active"
     },
     {
@@ -2628,10 +2628,10 @@
       "context": "Strategic Economic Aid",
       "fy": "2027",
       "total_budgetary_resources": 4000100000,
-      "unobligated_balance": 600015000,
-      "apportioned_unobligated": 468011700,
-      "unapportioned_unobligated": 96002400,
-      "expired_unobligated": 36000900,
+      "unobligated_balance": 320008000,
+      "apportioned_unobligated": 249606240,
+      "unapportioned_unobligated": 51201280,
+      "expired_unobligated": 19200480,
       "status": "Active"
     },
     {
@@ -2642,10 +2642,10 @@
       "context": "Legacy Credit Account",
       "fy": "2024",
       "total_budgetary_resources": 40000000,
-      "unobligated_balance": 5600000,
-      "apportioned_unobligated": 4368000,
-      "unapportioned_unobligated": 896000,
-      "expired_unobligated": 336000,
+      "unobligated_balance": 6400000,
+      "apportioned_unobligated": 4992000,
+      "unapportioned_unobligated": 1024000,
+      "expired_unobligated": 384000,
       "status": "Active"
     },
     {
@@ -2656,10 +2656,10 @@
       "context": "Legacy Credit Account",
       "fy": "2025",
       "total_budgetary_resources": 41400000,
-      "unobligated_balance": 6624000,
-      "apportioned_unobligated": 5166720,
-      "unapportioned_unobligated": 1059840,
-      "expired_unobligated": 397440,
+      "unobligated_balance": 3312000,
+      "apportioned_unobligated": 2583360,
+      "unapportioned_unobligated": 529920,
+      "expired_unobligated": 198720,
       "status": "Active"
     },
     {
@@ -2670,10 +2670,10 @@
       "context": "Legacy Credit Account",
       "fy": "2026",
       "total_budgetary_resources": 42800000,
-      "unobligated_balance": 3852000,
-      "apportioned_unobligated": 3004560,
-      "unapportioned_unobligated": 616320,
-      "expired_unobligated": 231120,
+      "unobligated_balance": 4280000,
+      "apportioned_unobligated": 3338400,
+      "unapportioned_unobligated": 684800,
+      "expired_unobligated": 256800,
       "status": "Active"
     },
     {
@@ -2684,10 +2684,10 @@
       "context": "Legacy Credit Account",
       "fy": "2027",
       "total_budgetary_resources": 44200000,
-      "unobligated_balance": 7072000,
-      "apportioned_unobligated": 5516160,
-      "unapportioned_unobligated": 1131520,
-      "expired_unobligated": 424320,
+      "unobligated_balance": 3094000,
+      "apportioned_unobligated": 2413320,
+      "unapportioned_unobligated": 495040,
+      "expired_unobligated": 185640,
       "status": "Active"
     },
     {
@@ -2698,10 +2698,10 @@
       "context": "Legacy Credit Guarantee",
       "fy": "2024",
       "total_budgetary_resources": 75000000,
-      "unobligated_balance": 9750000,
-      "apportioned_unobligated": 7605000,
-      "unapportioned_unobligated": 1560000,
-      "expired_unobligated": 585000,
+      "unobligated_balance": 12000000,
+      "apportioned_unobligated": 9360000,
+      "unapportioned_unobligated": 1920000,
+      "expired_unobligated": 720000,
       "status": "Active"
     },
     {
@@ -2726,10 +2726,10 @@
       "context": "Legacy Credit Guarantee",
       "fy": "2026",
       "total_budgetary_resources": 80250000,
-      "unobligated_balance": 7222500,
-      "apportioned_unobligated": 5633550,
-      "unapportioned_unobligated": 1155600,
-      "expired_unobligated": 433350,
+      "unobligated_balance": 9630000,
+      "apportioned_unobligated": 7511400,
+      "unapportioned_unobligated": 1540800,
+      "expired_unobligated": 577800,
       "status": "Active"
     },
     {
@@ -2740,10 +2740,10 @@
       "context": "Legacy Credit Guarantee",
       "fy": "2027",
       "total_budgetary_resources": 82875000,
-      "unobligated_balance": 6630000,
-      "apportioned_unobligated": 5171400,
-      "unapportioned_unobligated": 1060800,
-      "expired_unobligated": 397800,
+      "unobligated_balance": 9945000,
+      "apportioned_unobligated": 7757100,
+      "unapportioned_unobligated": 1591200,
+      "expired_unobligated": 596700,
       "status": "Active"
     },
     {
@@ -2754,10 +2754,10 @@
       "context": "Peace Corps",
       "fy": "2024",
       "total_budgetary_resources": 430000000,
-      "unobligated_balance": 30100000,
-      "apportioned_unobligated": 23478000,
-      "unapportioned_unobligated": 4816000,
-      "expired_unobligated": 1806000,
+      "unobligated_balance": 38700000,
+      "apportioned_unobligated": 30186000,
+      "unapportioned_unobligated": 6192000,
+      "expired_unobligated": 2322000,
       "status": "Active"
     },
     {
@@ -2768,10 +2768,10 @@
       "context": "Peace Corps",
       "fy": "2025",
       "total_budgetary_resources": 445049999,
-      "unobligated_balance": 35603999,
-      "apportioned_unobligated": 27771119,
-      "unapportioned_unobligated": 5696639,
-      "expired_unobligated": 2136241,
+      "unobligated_balance": 48955499,
+      "apportioned_unobligated": 38185289,
+      "unapportioned_unobligated": 7832879,
+      "expired_unobligated": 2937331,
       "status": "Active"
     },
     {
@@ -2782,10 +2782,10 @@
       "context": "Peace Corps",
       "fy": "2026",
       "total_budgetary_resources": 460100000,
-      "unobligated_balance": 64414000,
-      "apportioned_unobligated": 50242920,
-      "unapportioned_unobligated": 10306240,
-      "expired_unobligated": 3864840,
+      "unobligated_balance": 50611000,
+      "apportioned_unobligated": 39476580,
+      "unapportioned_unobligated": 8097760,
+      "expired_unobligated": 3036660,
       "status": "Active"
     },
     {
@@ -2796,10 +2796,10 @@
       "context": "Peace Corps",
       "fy": "2027",
       "total_budgetary_resources": 475150000,
-      "unobligated_balance": 57018000,
-      "apportioned_unobligated": 44474040,
-      "unapportioned_unobligated": 9122880,
-      "expired_unobligated": 3421080,
+      "unobligated_balance": 66521000,
+      "apportioned_unobligated": 51886380,
+      "unapportioned_unobligated": 10643360,
+      "expired_unobligated": 3991260,
       "status": "Active"
     },
     {
@@ -2810,10 +2810,10 @@
       "context": "MCC",
       "fy": "2024",
       "total_budgetary_resources": 930000000,
-      "unobligated_balance": 130200000,
-      "apportioned_unobligated": 101556000,
-      "unapportioned_unobligated": 20832000,
-      "expired_unobligated": 7812000,
+      "unobligated_balance": 139500000,
+      "apportioned_unobligated": 108810000,
+      "unapportioned_unobligated": 22320000,
+      "expired_unobligated": 8370000,
       "status": "Active"
     },
     {
@@ -2824,10 +2824,10 @@
       "context": "MCC",
       "fy": "2025",
       "total_budgetary_resources": 962549999,
-      "unobligated_balance": 86629499,
-      "apportioned_unobligated": 67571009,
-      "unapportioned_unobligated": 13860719,
-      "expired_unobligated": 5197771,
+      "unobligated_balance": 67378499,
+      "apportioned_unobligated": 52555229,
+      "unapportioned_unobligated": 10780559,
+      "expired_unobligated": 4042711,
       "status": "Active"
     },
     {
@@ -2838,10 +2838,10 @@
       "context": "MCC",
       "fy": "2026",
       "total_budgetary_resources": 995100000,
-      "unobligated_balance": 69657000,
-      "apportioned_unobligated": 54332460,
-      "unapportioned_unobligated": 11145120,
-      "expired_unobligated": 4179420,
+      "unobligated_balance": 89559000,
+      "apportioned_unobligated": 69856020,
+      "unapportioned_unobligated": 14329440,
+      "expired_unobligated": 5373540,
       "status": "Active"
     },
     {
@@ -2852,10 +2852,10 @@
       "context": "MCC",
       "fy": "2027",
       "total_budgetary_resources": 1027650000,
-      "unobligated_balance": 102765000,
-      "apportioned_unobligated": 80156700,
-      "unapportioned_unobligated": 16442400,
-      "expired_unobligated": 6165900,
+      "unobligated_balance": 113041500,
+      "apportioned_unobligated": 88172370,
+      "unapportioned_unobligated": 18086640,
+      "expired_unobligated": 6782490,
       "status": "Active"
     }
   ]
